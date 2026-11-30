@@ -79,9 +79,14 @@ const [featuredIndex, setFeaturedIndex] = useState(
     window.dispatchEvent(new Event('quadlibet:pause-background-music'));
   };
 
-  if (filteredVideos.length === 0) {
-    return (
-      <main className={styles.page}>
+if (filteredVideos.length === 0) {
+  return (
+    <main className={styles.page}>
+      <h1>No videos available in this category.</h1>
+    </main>
+  );
+}
+
 const featured = filteredVideos[featuredIndex] ?? filteredVideos[0];
 const leftIndex = (featuredIndex - 1 + filteredVideos.length) % filteredVideos.length;
 const rightIndex = (featuredIndex + 1) % filteredVideos.length;
