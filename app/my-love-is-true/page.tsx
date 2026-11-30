@@ -1,18 +1,17 @@
 
 export const metadata = {
-  title: "My Love Is True | Quadlibét",
+  title: "No Turning Back | Quadlibét",
   description:
-    "My Love Is True — the new four-track release from Quadlibét featuring Roger. Presale November 6, 2026.",
+    "No Turning Back — the upcoming new single from Quadlibét. Coming mid-January 2027.",
 };
-
 const tracks = [
-  "My Love Is True (Radio)",
-  "My Love Is True (Club Mix)",
-  "My Love Is True (Bonus Beats)",
-  "Guess Its Time (Club Edit_Bonus Track)",
+  "No Turning Back (Clean Club Mix)",
+  "No Turning Back (Clean Vocal Cut)",
+  "No Turning Back (Explicit Uncut Mix)",
+  "No Turning Back (Explicit Vocal Cut)",
 ];
 
-export default function MyLoveIsTruePage() {
+export default function NoTurningBackPage() {
   return (
     <main className="relative min-h-screen overflow-hidden bg-[#070510] text-white">
       {/* Neon background */}
@@ -32,7 +31,7 @@ export default function MyLoveIsTruePage() {
             QUADLIBÉT
           </a>
           <span className="text-xs font-semibold tracking-[0.25em] text-cyan-300">
-            NEW RELEASE
+            PRE-SAVE / UPCOMING RELEASE
           </span>
         </div>
       </header>
@@ -44,31 +43,31 @@ export default function MyLoveIsTruePage() {
         <div className="mx-auto w-full max-w-xl">
           <div className="rounded-2xl border border-fuchsia-400/30 bg-fuchsia-500/10 p-2 shadow-[0_0_60px_rgba(217,70,239,0.20)]">
             <img
-              src="/images/releases/my-love-is-true-cover.png"
-              alt="My Love Is True — Quadlibét featuring Roger"
+              src="/images/releases/No Turning Back.png"
+              alt="No Turning Back — Quadlibét"
               className="aspect-square w-full rounded-xl object-cover"
             />
           </div>
           <p className="mt-5 text-center text-xs font-semibold tracking-[0.35em] text-zinc-400">
-            QUADLIBÉT FEATURING ROGER
+            QUADLIBÉT
           </p>
         </div>
 
         {/* Release information */}
         <div className="text-center md:text-left">
           <p className="mb-5 text-sm font-bold uppercase tracking-[0.4em] text-cyan-300">
-            A New Freestyle Experience
+            THE NEXT CHAPTER
           </p>
 
           <h1 className="text-5xl font-black leading-tight tracking-tight md:text-7xl">
-            MY LOVE
+            NO TURNING
             <span className="block bg-gradient-to-r from-cyan-300 via-fuchsia-400 to-pink-500 bg-clip-text text-transparent">
-              IS TRUE
+              BACK
             </span>
           </h1>
 
           <p className="mt-6 text-lg text-zinc-300">
-            Quadlibét featuring Roger
+            A NEW FREESTYLE RELEASE FROM QUADLIBÉT
           </p>
 
           <div className="mt-10 grid gap-4 sm:grid-cols-2">
@@ -76,22 +75,22 @@ export default function MyLoveIsTruePage() {
               <p className="text-xs font-bold tracking-[0.2em] text-fuchsia-300">
                 PRESALE
               </p>
-              <p className="mt-2 text-2xl font-black">NOVEMBER 6</p>
-              <p className="mt-1 text-sm text-zinc-400">2026</p>
+              <p className="mt-2 text-2xl font-black">JANUARY 15</p>
+              <p className="mt-1 text-sm text-zinc-400">2027</p>
             </div>
 
             <div className="rounded-xl border border-cyan-400/40 bg-cyan-500/10 p-5">
               <p className="text-xs font-bold tracking-[0.2em] text-cyan-300">
                 OFFICIAL RELEASE
               </p>
-              <p className="mt-2 text-2xl font-black">NOVEMBER 20</p>
-              <p className="mt-1 text-sm text-zinc-400">2026</p>
+              <p className="mt-2 text-2xl font-black">JANUARY 22</p>
+              <p className="mt-1 text-sm text-zinc-400">2027</p>
             </div>
           </div>
 
        <div className="mt-10">
   <a
-    href="https://payhip.com/b/gmDHc"
+    href="https://payhip.com/b/ROZkF"
     target="_blank"
     rel="noopener noreferrer"
     className="inline-block w-full rounded-full border border-fuchsia-400/50 bg-gradient-to-r from-fuchsia-600 to-cyan-500 px-8 py-4 text-center font-bold tracking-[0.15em] text-white shadow-lg transition hover:scale-105 hover:shadow-fuchsia-500/30 sm:w-auto"
@@ -99,7 +98,7 @@ export default function MyLoveIsTruePage() {
     PRE-ORDER NOW — $4.99
   </a>
   <p className="mt-3 text-xs text-zinc-400">
-    Reserve your copy today. Downloads available November 20, 2026.
+    Pre-order No Turning Back beginning January 15. Downloads available January 22, 2027.
   </p>
 </div>
         </div>
@@ -112,7 +111,7 @@ export default function MyLoveIsTruePage() {
             THE COLLECTION
           </p>
           <h2 className="mt-3 text-3xl font-black md:text-4xl">
-            FOUR TRACKS. ONE LOVE.
+            FOUR MIXES. ONE MESSAGE.
           </h2>
         </div>
 
