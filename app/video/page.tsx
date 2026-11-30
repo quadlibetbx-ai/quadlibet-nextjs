@@ -15,12 +15,20 @@ const PLACEHOLDER_POSTER =
 
 type InputItem =
   | string
-  | { src: string; title?: string | null; poster?: string | null };
+  | {
+      src: string;
+      title?: string | null;
+      poster?: string | null;
+      year?: number;
+      category?: string;
+    };
 
 type VideoItem = {
   src: string;
   title: string;
   poster?: string;
+  year?: number;
+  category?: string;
 };
 
 function humanTitle(url: string) {
@@ -37,21 +45,28 @@ function toItem(entry: InputItem): VideoItem {
     return { src: entry, title: humanTitle(entry) };
   }
 
-  const src = entry.src;
-  const title = (entry.title ?? undefined) || humanTitle(src);
-  const poster = entry.poster ?? undefined;
+const src = entry.src;
+const title = (entry.title ?? undefined) || humanTitle(src);
+const poster = entry.poster ?? undefined;
+const year = entry.year;
+const category = entry.category;
 
-  return poster ? { src, title, poster } : { src, title };
+return { src, title, poster, year, category };
 }
 
 export default function VideoPage() {
   const raw = (Array.isArray(list) ? list : []) as unknown as InputItem[];
   const videos: VideoItem[] = raw.map((entry) => toItem(entry));
 
-  const [featuredIndex, setFeaturedIndex] = useState(
-    Math.max(0, videos.length - 1)
-  );
+  const [activeCategory, setActiveCategory] = useState("All Videos");
 
+const filteredVideos = activeCategory === "All Videos"
+  ? videos
+  : videos.filter((video) => video.category === activeCategory);
+
+const [featuredIndex, setFeaturedIndex] = useState(
+  Math.max(0, filteredVideos.length - 1)
+);
   const handlePlay = (e: SyntheticEvent<HTMLVideoElement>) => {
     const currentVideo = e.currentTarget;
 
@@ -64,22 +79,17 @@ export default function VideoPage() {
     window.dispatchEvent(new Event('quadlibet:pause-background-music'));
   };
 
-  if (videos.length === 0) {
+  if (filteredVideos.length === 0) {
     return (
       <main className={styles.page}>
-        <h1>No videos available</h1>
-      </main>
-    );
-  }
+const featured = filteredVideos[featuredIndex] ?? filteredVideos[0];
+const leftIndex = (featuredIndex - 1 + filteredVideos.length) % filteredVideos.length;
+const rightIndex = (featuredIndex + 1) % filteredVideos.length;
 
-  const featured = videos[featuredIndex] ?? videos[0];
-  const leftIndex = (featuredIndex - 1 + videos.length) % videos.length;
-  const rightIndex = (featuredIndex + 1) % videos.length;
+const leftVideo = filteredVideos[leftIndex];
+const rightVideo = filteredVideos[rightIndex];
 
-  const leftVideo = videos[leftIndex];
-  const rightVideo = videos[rightIndex];
-
-  const videoType = featured.src.toLowerCase().split('?')[0].endsWith('.mov')
+    const videoType = featured.src.toLowerCase().split('?')[0].endsWith('.mov')
     ? 'video/quicktime'
     : 'video/mp4';
 
@@ -90,6 +100,24 @@ export default function VideoPage() {
         <div>OFFICIAL VIDEO COLLECTION</div>
       </header>
 
+      <nav className={styles.categoryNav}>
+  {["All Videos", "Music Videos"].map((category) => (
+    <button
+      key={category}
+      type="button"
+      className={`${styles.categoryButton} ${
+        activeCategory === category ? styles.categoryActive : ""
+      }`}
+      onClick={() => {
+        setActiveCategory(category);
+        setFeaturedIndex(0);
+      }}
+    >
+      {category}
+    </button>
+  ))}
+</nav>
+      
       <section className={styles.stage}>
         <div className={styles.sideRail}>
           <button
@@ -103,11 +131,17 @@ export default function VideoPage() {
               alt={leftVideo.title}
             />
             <div className={styles.sideTitle}>{leftVideo.title}</div>
+            <div style={{ color: "#b9c0cc", fontSize: "13px", letterSpacing: "3px", marginTop: "5px" }}>
+  {leftVideo.year}
+</div>
           </button>
         </div>
 
         <div className={styles.featured}>
           <h1 className={styles.featuredTitle}>{featured.title}</h1>
+          <div style={{ color: "#b9c0cc", fontSize: "16px", letterSpacing: "4px", textAlign: "center", marginBottom: "14px" }}>
+  {featured.year}
+</div>
 
           <video
             key={featured.src}
@@ -140,6 +174,9 @@ export default function VideoPage() {
               alt={rightVideo.title}
             />
             <div className={styles.sideTitle}>{rightVideo.title}</div>
+            <div style={{ color: "#b9c0cc", fontSize: "13px", letterSpacing: "3px", marginTop: "5px" }}>
+  {rightVideo.year}
+</div>
           </button>
         </div>
       </section>
