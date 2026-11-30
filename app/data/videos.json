@@ -2,16 +2,22 @@
   {
     "src": "https://quadlibet-media.s3.amazonaws.com/quadlibetmusic.com/Videos/Quadlib%C3%A8t%20(QB)%20-%20Set%20Me%20Free%20(Official%20Video).mp4",
     "title": "Set Me Free",
-    "poster": "/images/video-thumbs/setmefree.jpg"
+    "poster": "/images/releases/set-me-free-video-card.png",
+"year": 2018,
+"category": "Music Videos"
   },
   {
     "src": "https://quadlibet-media.s3.amazonaws.com/quadlibetmusic.com/Videos/Quadlib%C3%A8t%20(QB)%20-%20Spread%20Your%20Wings%20(Official%20Video).mp4",
     "title": "Spread Your Wings",
-    "poster": "/images/video-thumbs/spreadyourwings-v2.jpg"
+    "poster": "/images/releases/spread-your-wings-video-card.png",
+"year": 2019,
+"category": "Music Videos"
   },
   {
     "src": "https://quadlibet-media.s3.amazonaws.com/quadlibetmusic.com/Videos/Quadlibet%20-%20Take%20Me%20I'm%20Yours%20(1).mp4",
     "title": "Take Me I'm Yours",
-    "poster": "/images/video-thumbs/takemeimyours.jpg"
+    "poster": "/images/releases/take-me-im-yours-video-card.png",
+"year": 1994,
+"category": "Music Videos"
   }
 ]
