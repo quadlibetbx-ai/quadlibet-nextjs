@@ -412,9 +412,9 @@ export default function ListenPage() {
       <span className={styles.sectionEyebrow}>
         SUPPORT INDEPENDENT MUSIC
       </span>
-      <h2>THE QUADLIBÉT STORE</h2>
+      <h2>NEW RELEASES</h2>
     </div>
-    <span className={styles.count}>8 RELEASES</span>
+    <span className={styles.count}>9 RELEASES</span>
   </div>
 
   <div className={styles.storeGrid}>
@@ -499,6 +499,7 @@ export default function ListenPage() {
     </div>
 
     <div className={styles.storeCard}>
+      <div className={styles.newReleaseBadge}>NEW RELEASE</div>
       <img
         src="/images/releases/my-love-is-true-cover.png"
         alt="My Love Is True cover"
@@ -513,8 +514,26 @@ export default function ListenPage() {
         BUY NOW
       </a>
     </div>
+
+    <div className={styles.storeCard}>
+  <div className={styles.newReleaseBadge}>NEW RELEASE</div>
+  <img
+    src="/images/releases/Tainted Love_ Gritty Urban Heart.png"
+    alt="Tainted Love — Quadlibét"
+    className={styles.storeArtwork}
+  />
+  <h3>Tainted Love</h3>
+  <p className={styles.storeDescription}>
+    Four Mixes
+  </p>
+  <p className={styles.storePrice}>$4.99</p>
+  <a className={styles.storeButton} href="https://payhip.com/b/PovTC" target="_blank" rel="noopener noreferrer">
+    BUY NOW
+  </a>
+</div>
     
           <div className={styles.storeCard}>
+            <div className={styles.newReleaseBadge}>NEW RELEASE</div>
             <img
               src="/images/releases/Hollywood Nights_ In Memory of Kenny Moulton.png"
               alt="Sitting Here Kenny Moulton Cali-Mix cover"
@@ -531,6 +550,7 @@ export default function ListenPage() {
           </div>
 
           <div className={styles.storeCard}>
+            <div className={styles.newReleaseBadge}>NEW RELEASE</div>
             <img
               src="/images/releases/together-quadlibet-cover.png"
               alt="Together feat. Coreena cover"
