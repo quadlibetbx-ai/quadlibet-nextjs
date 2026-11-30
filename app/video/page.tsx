@@ -135,23 +135,16 @@ const rightVideo = filteredVideos[rightIndex];
               src={leftVideo.poster || PLACEHOLDER_POSTER}
               alt={leftVideo.title}
             />
-            <div className={styles.sideTitle}>{leftVideo.title}</div>
-            <div style={{ color: "#b9c0cc", fontSize: "13px", letterSpacing: "3px", marginTop: "5px" }}>
-  {leftVideo.year}
-</div>
+          
           </button>
         </div>
 
         <div className={styles.featured}>
-          <h1 className={styles.featuredTitle}>{featured.title}</h1>
-          <div style={{ color: "#b9c0cc", fontSize: "16px", letterSpacing: "4px", textAlign: "center", marginBottom: "14px" }}>
-  {featured.year}
-</div>
-
+    
           <video
-            key={featured.src}
-            className={styles.featuredVideo}
-            controls
+  key={featured.src}
+  className={styles.featuredVideo} 
+          controls
             playsInline
             preload="metadata"
             poster={featured.poster || PLACEHOLDER_POSTER}
@@ -178,10 +171,7 @@ const rightVideo = filteredVideos[rightIndex];
               src={rightVideo.poster || PLACEHOLDER_POSTER}
               alt={rightVideo.title}
             />
-            <div className={styles.sideTitle}>{rightVideo.title}</div>
-            <div style={{ color: "#b9c0cc", fontSize: "13px", letterSpacing: "3px", marginTop: "5px" }}>
-  {rightVideo.year}
-</div>
+         
           </button>
         </div>
       </section>
