@@ -527,9 +527,9 @@ export default function ListenPage() {
     Four Mixes
   </p>
   <p className={styles.storePrice}>$4.99</p>
-  <a className={styles.storeButton} href="https://payhip.com/b/PovTC" target="_blank" rel="noopener noreferrer">
-    BUY NOW
-  </a>
+ <div className="mt-2 text-sm font-bold tracking-widest text-cyan-300">
+  COMING SOON
+</div>
 </div>
     
           <div className={styles.storeCard}>
