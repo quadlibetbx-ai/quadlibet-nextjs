@@ -89,14 +89,10 @@ export default function NoTurningBackPage() {
           </div>
 
        <div className="mt-10">
-  <a
-    href="https://payhip.com/b/ROZkF"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="inline-block w-full rounded-full border border-fuchsia-400/50 bg-gradient-to-r from-fuchsia-600 to-cyan-500 px-8 py-4 text-center font-bold tracking-[0.15em] text-white shadow-lg transition hover:scale-105 hover:shadow-fuchsia-500/30 sm:w-auto"
-  >
-    PRE-ORDER NOW — $4.99
-  </a>
+<div className="inline-block w-full rounded-full border border-cyan-400/50 bg-cyan-500/10 px-8 py-4 text-center font-bold tracking-widest text-cyan-300">
+  COMING JANUARY 22, 2027
+</div>
+ 
   <p className="mt-3 text-xs text-zinc-400">
     Pre-order No Turning Back beginning January 15. Downloads available January 22, 2027.
   </p>
