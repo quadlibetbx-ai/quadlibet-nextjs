@@ -76,7 +76,7 @@ export default function HomePage() {
             <img
               alt="Quadlibét promo"
               className="w-full h-full object-cover brightness-90 contrast-95"
-              src="/images/home/home-2.jpg"
+              src="/images/home/home-3.png"
             />
           </div>
         </div>
