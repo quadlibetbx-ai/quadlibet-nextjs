@@ -273,7 +273,7 @@ export default function ListenPage() {
         <div className={styles.albumCard}>
           <div className={styles.albumArtwork}>
   <img
-    src="/images/releases/mood-swings-cover.png"
+    src="/images/releases/mood-swings-city-stride.png"
     alt="Quadlibét - Mood Swings original album cover"
     className={styles.albumCover}
   />
